@@ -1,0 +1,10 @@
+/var/log/fortify.log {
+    weekly
+    rotate 12
+    compress
+    delaycompress
+    missingok
+    notifempty
+    maxsize 10M
+    create 640 root root
+}

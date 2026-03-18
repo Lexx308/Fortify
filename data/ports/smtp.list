@@ -1,0 +1,4 @@
+# SMTP / Email ports — block to prevent spam abuse
+25
+465
+587

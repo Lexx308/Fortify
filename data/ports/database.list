@@ -1,0 +1,8 @@
+# Database ports — block to prevent data exfiltration
+1433
+3306
+5432
+6379
+27017
+9200
+9300
